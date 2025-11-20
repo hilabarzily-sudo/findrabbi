@@ -1,0 +1,22 @@
+# ===================================
+# Find My Rabbi - Environment Variables Template
+# ===================================
+# Copy this content to .env.local and fill in your actual values
+
+NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key_here
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
+NEXT_PUBLIC_APP_URL=https://yourdomain.com
+NODE_ENV=production
+
+# OPTIONAL:
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=pk_test_your_key
+STRIPE_SECRET_KEY=sk_test_your_key
+NEXT_PUBLIC_MAPBOX_TOKEN=your_mapbox_token
+SENDGRID_API_KEY=your_sendgrid_key
+TWILIO_ACCOUNT_SID=your_twilio_sid
+TWILIO_AUTH_TOKEN=your_twilio_token
+NEXT_PUBLIC_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+NEXT_PUBLIC_SENTRY_DSN=https://your_sentry_dsn
+
+

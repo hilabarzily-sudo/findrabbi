@@ -1,0 +1,62 @@
+MIT License
+
+Copyright (c) 2024 Find My Rabbi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+NOTES FOR BUYERS/CLIENTS:
+
+1. COMMERCIAL LICENSE:
+   If you purchase this application for commercial use, you receive full rights
+   to modify, rebrand, and sell the application as your own. The MIT license
+   allows maximum flexibility.
+
+2. SUPPORT & WARRANTY:
+   - This software is provided "as is" without warranty
+   - Optional support and maintenance agreements available separately
+   - Custom development and feature additions available upon request
+
+3. THIRD-PARTY SERVICES:
+   This application integrates with third-party services (Supabase, Stripe, etc.)
+   that have their own terms of service and pricing. These are NOT included
+   in the purchase price and must be set up separately.
+
+4. REBRANDING:
+   You are free to:
+   - Change the name "Find My Rabbi" to your own brand
+   - Modify the logo and branding
+   - Adjust the color scheme
+   - Add or remove features
+   - Use for multiple domains (no additional licensing required)
+
+5. REDISTRIBUTION:
+   - You MAY sell customized versions of this software to your own clients
+   - You MUST include this license file in redistributions
+   - Attribution is appreciated but not required
+
+6. MODIFICATIONS:
+   Any modifications you make to the codebase become your intellectual property,
+   but the original codebase remains under the MIT license.
+
+For questions about licensing or custom agreements, please contact:
+[Your Contact Information]
+
+
