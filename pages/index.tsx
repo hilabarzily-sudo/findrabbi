@@ -34,10 +34,16 @@ export default function HomePage() {
         .order('rating_avg', { ascending: false })
         .limit(6)
 
-      if (error) throw error
+      if (error) {
+        console.error('Error loading featured rabbis:', error)
+        // Don't show error to user if no rabbis found - it's expected on first run
+        setFeaturedRabbis([])
+        return
+      }
       setFeaturedRabbis(data || [])
     } catch (error) {
       console.error('Error loading featured rabbis:', error)
+      setFeaturedRabbis([])
     }
   }
 
@@ -589,6 +595,13 @@ export default function HomePage() {
           </div>
         </section>
       </div>
+
+      {/* Floating CTA */}
+      <FloatingCTA
+        type="search"
+        text="חפש רבנים"
+        link="/search"
+      />
     </Layout>
   )
 }
