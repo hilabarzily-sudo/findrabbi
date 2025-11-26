@@ -595,13 +595,6 @@ export default function HomePage() {
           </div>
         </section>
       </div>
-
-      {/* Floating CTA */}
-      <FloatingCTA
-        type="search"
-        text="חפש רבנים"
-        link="/search"
-      />
     </Layout>
   )
 }
