@@ -95,7 +95,7 @@ export default function BookingPage() {
         .order('date', { ascending: true })
 
       if (error) throw error
-      const dates = data?.map(d => d.date) || []
+      const dates = data?.map((d: any) => d.date) || []
       setAvailableDates(dates)
     } catch (error) {
       console.error('Error loading availability:', error)
