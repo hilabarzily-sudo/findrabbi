@@ -71,11 +71,11 @@ export default function RabbiAnalyticsPage() {
       const thisYear = now.getFullYear()
 
       // Calculate metrics
-      const completedEvents = events?.filter(e => e.status === 'completed') || []
-      const requestedEvents = events?.filter(e => e.status === 'requested') || []
-      const confirmedEvents = events?.filter(e => e.status === 'confirmed') || []
+      const completedEvents = events?.filter((e: any) => e.status === 'completed') || []
+      const requestedEvents = events?.filter((e: any) => e.status === 'requested') || []
+      const confirmedEvents = events?.filter((e: any) => e.status === 'confirmed') || []
 
-      const totalRevenue = completedEvents.reduce((sum, e) => sum + (parseFloat(e.agreed_price) || 0), 0)
+      const totalRevenue = completedEvents.reduce((sum: number, e: any) => sum + (parseFloat(e.agreed_price) || 0), 0)
       
       const monthlyEvents = completedEvents.filter(e => {
         const date = new Date(e.event_datetime)
