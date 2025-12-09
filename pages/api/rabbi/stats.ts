@@ -66,7 +66,7 @@ export default async function handler(
     if (revenueError) throw revenueError
 
     const totalRevenue = revenueData?.reduce(
-      (sum, event) => sum + (parseFloat(event.agreed_price) || 0),
+      (sum: number, event) => sum + (parseFloat(event.agreed_price) || 0),
       0
     ) || 0
 
