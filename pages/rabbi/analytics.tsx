@@ -77,12 +77,12 @@ export default function RabbiAnalyticsPage() {
 
       const totalRevenue = completedEvents.reduce((sum: number, e: any) => sum + (parseFloat(e.agreed_price) || 0), 0)
       
-      const monthlyEvents = completedEvents.filter(e => {
+      const monthlyEvents = completedEvents.filter((e: any) => {
         const date = new Date(e.event_datetime)
         return date.getMonth() === thisMonth && date.getFullYear() === thisYear
       })
 
-      const monthlyRevenue = monthlyEvents.reduce((sum, e) => sum + (parseFloat(e.agreed_price) || 0), 0)
+      const monthlyRevenue = monthlyEvents.reduce((sum: number, e: any) => sum + (parseFloat(e.agreed_price) || 0), 0)
 
       const conversionRate = requestedEvents.length > 0 
         ? ((confirmedEvents.length + completedEvents.length) / requestedEvents.length) * 100 
@@ -94,7 +94,7 @@ export default function RabbiAnalyticsPage() {
 
       // Events by type
       const byType: Record<string, number> = {}
-      completedEvents.forEach(e => {
+      completedEvents.forEach((e: any) => {
         byType[e.event_type] = (byType[e.event_type] || 0) + 1
       })
 
