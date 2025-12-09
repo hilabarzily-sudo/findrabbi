@@ -49,9 +49,9 @@ export default function DashboardPage() {
       setEvents(eventsData || [])
 
       // Calculate stats
-      const confirmed = eventsData?.filter(e => e.status === 'confirmed').length || 0
-      const pending = eventsData?.filter(e => e.status === 'requested' || e.status === 'pending').length || 0
-      const cancelled = eventsData?.filter(e => e.status === 'cancelled').length || 0
+      const confirmed = eventsData?.filter((e: any) => e.status === 'confirmed').length || 0
+      const pending = eventsData?.filter((e: any) => e.status === 'requested' || e.status === 'pending').length || 0
+      const cancelled = eventsData?.filter((e: any) => e.status === 'cancelled').length || 0
 
       setStats({
         total: eventsData?.length || 0,
